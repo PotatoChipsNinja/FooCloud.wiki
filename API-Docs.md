@@ -1,3 +1,4 @@
+# API 文档
 ## 鉴权机制
 - 服务端使用 JSON Web Token (JWT) 标准和 RSA with SHA-256 非对称加密算法对接收的 API 请求进行鉴权
 - 用户向服务端发送除 **登录** 和 **注册** 以外的 API 请求时，均需在请求头的 `Authorization` 属性中加入登录时由服务端颁发的 `token`，携带格式为 `Authorization: Bearer <token>`
