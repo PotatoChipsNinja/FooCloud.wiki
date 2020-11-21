@@ -1,7 +1,7 @@
 # 文件服务
-## 获取文件列表
+## 获取目录信息
 ### 接口描述
-接口 URL: `/api/disk/getList`
+接口 URL: `/api/disk/directory`
 
 请求方法： `GET`
 
@@ -14,7 +14,6 @@
 ### 正确情况返回
 | 属性 | 类型 | 说明 |
 | :--: | :--: | :--: |
-| itemNum | Integer | 项目（文件+目录）数量 |
 | fileNum | Integer | 文件数量 |
 | dirNum | Integer | 目录数量 |
 | item | [[ItemObj]](#ItemObj) | 项目列表 |
