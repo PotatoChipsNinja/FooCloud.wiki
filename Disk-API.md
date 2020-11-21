@@ -1,0 +1,30 @@
+# 文件操作接口
+## 获取文件列表
+### 接口描述
+接口 URL: `/api/disk/getList`
+
+请求方法： `GET`
+
+### 请求参数
+| 参数名称 | 必选 | 类型 | 说明 |
+| :--: | :--: | :--: | :--: |
+| path | 是 | String | 请求目录路径，根目录为 `/` |
+| sort | 否 | Integer | 排序方式，`0` 为按名称升序，`1` 为按名称降序，`2` 为按时间升序，`3` 为按时间降序，默认值为 `0` |
+
+### 正确情况返回
+| 属性 | 类型 | 说明 |
+| :--: | :--: | :--: |
+| itemNum | Integer | 项目（文件+目录）数量 |
+| fileNum | Integer | 文件数量 |
+| dirNum | Integer | 目录数量 |
+| item | [[ItemObj]](#ItemObj) | 项目列表 |
+
+#### ItemObj
+| 属性 | 类型 | 说明 |
+| :--: | :--: | :--: |
+| name | String | 项目名 |
+| type | String | 项目类型，值为 `"dir"` 或 `"file"` |
+| path | String | 项目路径 |
+| UUID | String | 文件 UUID。目录此属性值为 `""` |
+| size | Integer | 文件大小，单位为字节。目录此属性值为 `0` |
+| time | Integer | 修改时间，为 Unix 时间戳（自 1970 年 1 月 1 日以来的毫秒数） |
