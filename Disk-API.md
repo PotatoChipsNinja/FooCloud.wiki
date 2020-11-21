@@ -16,7 +16,7 @@
 | :--: | :--: | :--: |
 | fileNum | Integer | 文件数量 |
 | dirNum | Integer | 目录数量 |
-| item | [[ItemObj]](#ItemObj) | 项目列表 |
+| items | [[ItemObj]](#ItemObj) | 项目列表 |
 
 #### ItemObj
 | 属性 | 类型 | 说明 |
