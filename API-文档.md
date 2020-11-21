@@ -85,19 +85,17 @@
 #### 正确情况返回
 | 属性 | 类型 | 说明 |
 | :--: | :--: | :--: |
-| directory | [[DirInfo](#DirInfo)] | 目录列表 |
-| file | [[FileInfo](#FileInfo)] | 文件列表 |
+| itemNum | Integer | 项目（文件+目录）数量 |
+| fileNum | Integer | 文件数量 |
+| dirNum | Integer | 目录数量 |
+| item | [[ItemObj]](#ItemObj) | 项目列表 |
 
-##### DirInfo
+##### ItemObj
 | 属性 | 类型 | 说明 |
 | :--: | :--: | :--: |
-| name | String | 目录名 |
+| name | String | 项目名 |
+| type | String | 项目类型，值为 `"dir"` 或 `"file"` |
+| path | String | 项目路径 |
+| UUID | String | 文件 UUID。目录此属性值为 `""` |
+| size | Integer | 文件大小，单位为字节。目录此属性值为 `0` |
 | time | Integer | 修改时间，为 Unix 时间戳（自 1970 年 1 月 1 日以来的毫秒数） |
-
-##### FileInfo
-| 属性 | 类型 | 说明 |
-| :--: | :--: | :--: |
-| name | String | 文件名 |
-| size | Integer | 文件大小，单位为字节 |
-| time | Integer | 修改时间，为 Unix 时间戳（自 1970 年 1 月 1 日以来的毫秒数） |
-
