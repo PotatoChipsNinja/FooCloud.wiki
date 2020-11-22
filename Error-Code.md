@@ -21,3 +21,4 @@
 | :--: | :--: | :--: | :--: | :--: |
 | 301 | Directory Not Exist | `/directory`, `/createDir` | 不存在该目录 | `403 Forbidden` |
 | 302 | Directory Already Exist | `/createDir` | 目录已经存在 | `403 Forbidden` |
+| 303 | File Already Exist | `/upload` | 文件已经存在 | `403 Forbidden` |
