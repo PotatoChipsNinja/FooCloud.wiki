@@ -11,4 +11,4 @@
 | 301 | Illegal Username | `/register` | 非法用户名，用户名须在 5-20 个字符之间 | `403 Forbidden` |
 | 302 | Illegal Password | `/register` | 非法密码，密码须在 8-32 个字符之间 | `403 Forbidden` |
 | 303 | Occupied Username | `/register` | 用户名已被占用 | `403 Forbidden` |
-| 401 | Directory Not Exist | `/directory` | 不存在该目录 | `403 Forbidden` |
+| 401 | Directory Not Exist | `/directory`, `/createDir` | 不存在该目录 | `403 Forbidden` |
