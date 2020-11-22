@@ -19,6 +19,7 @@
 ## 文件服务接口错误 (3XX)
 | 错误码 | 错误信息 | 适用 API | 说明 | HTTP 状态码 |
 | :--: | :--: | :--: | :--: | :--: |
-| 301 | Directory Not Exist | `/directory`, `/createDir` | 不存在该目录 | `403 Forbidden` |
+| 301 | Directory Not Exist | `/directory`, `/createDir`, `/upload`, `/download` | 目录不存在 | `403 Forbidden` |
 | 302 | Directory Already Exist | `/createDir` | 目录已经存在 | `403 Forbidden` |
 | 303 | File Already Exist | `/upload` | 文件已经存在 | `403 Forbidden` |
+| 304 | File Not Exist | `/download` | 文件不存在 | `403 Forbidden` |
