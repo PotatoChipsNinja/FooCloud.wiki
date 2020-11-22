@@ -24,7 +24,6 @@
 | name | String | 项目名 |
 | type | String | 项目类型，值为 `"dir"` 或 `"file"` |
 | path | String | 项目路径 |
-| UUID | String | 文件 UUID。目录此属性值为 `""` |
 | size | Integer | 文件大小，单位为字节。目录此属性值为 `0` |
 | time | Integer | 修改时间，为 Unix 时间戳（自 1970 年 1 月 1 日以来的毫秒数） |
 
@@ -41,6 +40,26 @@
 | :--: | :--: | :--: | :--: |
 | name | 是 | String | 目录名 |
 | path | 是 | String | 新目录的父级路径 |
+
+### 正确情况返回
+| 属性 | 类型 | 说明 |
+| :--: | :--: | :--: |
+| success | Boolean | 值恒为 `true` |
+
+## 上传文件
+### 接口描述
+接口 URL: `/api/disk/upload`
+
+请求方法： `POST`
+
+编码方式： `multipart/form-data`
+
+### 请求参数
+| 参数名称 | 必选 | 类型 | 说明 |
+| :--: | :--: | :--: | :--: |
+| name | 是 | String | 文件名 |
+| path | 是 | String | 文件目录 |
+| file | 是 | File | 文件 |
 
 ### 正确情况返回
 | 属性 | 类型 | 说明 |
