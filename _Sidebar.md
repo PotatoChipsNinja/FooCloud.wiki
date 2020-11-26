@@ -12,3 +12,4 @@
   * [API 列表](https://github.com/PotatoChipsNinja/FooCloud/wiki/API-List)
     * [用户服务](https://github.com/PotatoChipsNinja/FooCloud/wiki/User-API)
     * [文件服务](https://github.com/PotatoChipsNinja/FooCloud/wiki/Disk-API)
+    * [分享服务](https://github.com/PotatoChipsNinja/FooCloud/wiki/Share-API)
