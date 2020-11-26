@@ -82,3 +82,44 @@
 | 属性 | 类型 | 说明 |
 | :--: | :--: | :--: |
 | success | Boolean | 值恒为 `true` |
+
+## 移动项目
+### 接口描述
+接口 URL: `/api/disk/move`
+
+请求方法： `POST`
+
+编码方式： `application/x-www-form-urlencoded`
+
+### 请求参数
+| 参数名称 | 必选 | 类型 | 说明 |
+| :--: | :--: | :--: | :--: |
+| name | 是 | String | 项目名 |
+| type | 是 | String | 项目类型，值为 `"dir"` 或 `"file"` |
+| path | 是 | String | 项目路径 |
+| target | 是 | String | 目标路径 |
+
+### 正确情况返回
+| 属性 | 类型 | 说明 |
+| :--: | :--: | :--: |
+| success | Boolean | 值恒为 `true` |
+
+## 删除项目
+### 接口描述
+接口 URL: `/api/disk/remove`
+
+请求方法： `POST`
+
+编码方式： `application/x-www-form-urlencoded`
+
+### 请求参数
+| 参数名称 | 必选 | 类型 | 说明 |
+| :--: | :--: | :--: | :--: |
+| name | 是 | String | 项目名 |
+| type | 是 | String | 项目类型，值为 `"dir"` 或 `"file"` |
+| path | 是 | String | 项目路径 |
+
+### 正确情况返回
+| 属性 | 类型 | 说明 |
+| :--: | :--: | :--: |
+| success | Boolean | 值恒为 `true` |
