@@ -1,11 +1,11 @@
 # 备忘录服务
 ## 创建便签
 ### 接口描述
-接口 URL: `/api/memo/createNote`
+接口 URL：`/api/memo/createNote`
 
-请求方法: `POST`
+请求方法：`POST`
 
-编码方式： `application/x-www-form-urlencoded`
+编码方式：`application/x-www-form-urlencoded`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
@@ -20,9 +20,9 @@
 
 ## 获取备忘录信息
 ### 接口描述
-接口 URL: `/api/memo/getNotes`
+接口 URL：`/api/memo/getNotes`
 
-请求方法: `Get`
+请求方法：`Get`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
@@ -45,11 +45,11 @@
 
 ## 修改便签
 ### 接口描述
-接口 URL: `/api/memo/editNote`
+接口 URL：`/api/memo/editNote`
 
-请求方法: `POST`
+请求方法：`POST`
 
-编码方式： `application/x-www-form-urlencoded`
+编码方式：`application/x-www-form-urlencoded`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
@@ -65,11 +65,11 @@
 
 ## 删除便签
 ### 接口描述
-接口 URL: `/api/memo/deleteNote`
+接口 URL：`/api/memo/deleteNote`
 
-请求方法: `POST`
+请求方法：`POST`
 
-编码方式： `application/x-www-form-urlencoded`
+编码方式：`application/x-www-form-urlencoded`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
