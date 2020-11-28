@@ -23,3 +23,8 @@
 | 302 | Directory Already Exist | `/createDir` | 目录已经存在 | `403 Forbidden` |
 | 303 | File Already Exist | `/upload` | 文件已经存在 | `403 Forbidden` |
 | 304 | File Not Exist | `/download` | 文件不存在 | `403 Forbidden` |
+
+## 备忘录服务接口错误 (4XX)
+| 错误码 | 错误信息 | 适用 API | 说明 | HTTP 状态码 |
+| :--: | :--: | :--: | :--: | :--: |
+| 401 | Note Not Exist | `/getNotes`, `/editNote`, `/deleteNote` | 便签不存在 | `403 Forbidden` |
