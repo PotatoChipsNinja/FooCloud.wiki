@@ -8,23 +8,24 @@
 | 104 | Internal Error | 全局 | 内部错误 | `500 Internal Server Error` |
 
 ## 用户服务接口错误 (2XX)
-| 错误码 | 错误信息 | 适用 API | 说明 | HTTP 状态码 |
-| :--: | :--: | :--: | :--: | :--: |
-| 201 | Username Not Exist | `/login` | 不存在该用户 | `403 Forbidden` |
-| 202 | Wrong Password | `/login` | 密码错误 | `403 Forbidden` |
-| 203 | Illegal Username | `/register` | 非法用户名，用户名须在 5-20 个字符之间 | `403 Forbidden` |
-| 204 | Illegal Password | `/register` | 非法密码，密码须在 8-32 个字符之间 | `403 Forbidden` |
-| 205 | Occupied Username | `/register` | 用户名已被占用 | `403 Forbidden` |
+| 错误码 | 错误信息 | 说明 | HTTP 状态码 |
+| :--: | :--: | :--: | :--: |
+| 201 | Username Not Exist | `/login` | `403 Forbidden` |
+| 202 | Wrong Password | `/login` | `403 Forbidden` |
+| 203 | Illegal Username | `/register` | `403 Forbidden` |
+| 204 | Illegal Password | `/register` | `403 Forbidden` |
+| 205 | Occupied Username | `/register` | `403 Forbidden` |
 
-## 文件服务接口错误 (3XX)
-| 错误码 | 错误信息 | 适用 API | 说明 | HTTP 状态码 |
-| :--: | :--: | :--: | :--: | :--: |
-| 301 | Directory Not Exist | `/directory`, `/createDir`, `/upload`, `/download` | 目录不存在 | `403 Forbidden` |
-| 302 | Directory Already Exist | `/createDir` | 目录已经存在 | `403 Forbidden` |
-| 303 | File Already Exist | `/upload` | 文件已经存在 | `403 Forbidden` |
-| 304 | File Not Exist | `/download` | 文件不存在 | `403 Forbidden` |
+## 文件和分享服务接口错误 (3XX)
+| 错误码 | 错误信息 | 说明 | HTTP 状态码 |
+| :--: | :--: | :--: | :--: |
+| 301 | Directory Not Exist | 目录不存在 | `403 Forbidden` |
+| 302 | Directory Already Exist | 目录已经存在 | `403 Forbidden` |
+| 303 | File Already Exist | 文件已经存在 | `403 Forbidden` |
+| 304 | File Not Exist | 文件不存在 | `403 Forbidden` |
+| 305 | Share Not Exist | 分享不存在 | `403 Forbidden` |
 
 ## 备忘录服务接口错误 (4XX)
-| 错误码 | 错误信息 | 适用 API | 说明 | HTTP 状态码 |
-| :--: | :--: | :--: | :--: | :--: |
-| 401 | Note Not Exist | `/getNotes`, `/editNote`, `/deleteNote` | 便签不存在 | `403 Forbidden` |
+| 错误码 | 错误信息 | 说明 | HTTP 状态码 |
+| :--: | :--: | :--: | :--: |
+| 401 | Note Not Exist | 便签不存在 | `403 Forbidden` |
