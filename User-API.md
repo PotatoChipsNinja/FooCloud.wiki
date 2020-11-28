@@ -1,11 +1,11 @@
 # 用户服务
 ## 注册
 ### 接口描述
-接口 URL: `/api/user/register`
+接口 URL：`/api/user/register`
 
-请求方法： `POST`
+请求方法：`POST`
 
-编码方式： `application/x-www-form-urlencoded`
+编码方式：`application/x-www-form-urlencoded`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
@@ -20,11 +20,11 @@
 
 ## 登录
 ### 接口描述
-接口 URL: `/api/user/login`
+接口 URL：`/api/user/login`
 
-请求方法： `POST`
+请求方法：`POST`
 
-编码方式： `application/x-www-form-urlencoded`
+编码方式：`application/x-www-form-urlencoded`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
