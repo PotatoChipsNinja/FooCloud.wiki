@@ -37,8 +37,26 @@
 #### ShareObj
 | 属性 | 类型 | 说明 |
 | :--: | :--: | :--: |
-| UUID | String | UUID |
+| UUID | String | 分享 UUID |
 | name | String | 文件名 |
 | time | String | 分享时间戳 |
 | password | String | 分享密码 |
 | link | String | 分享链接后缀 |
+
+## 取消分享
+### 接口描述
+接口 URL: `/api/share/cancel`
+
+请求方法： `POST`
+
+编码方式： `application/x-www-form-urlencoded`
+
+### 请求参数
+| 参数名称 | 必选 | 类型 | 说明 |
+| :--: | :--: | :--: | :--: |
+| UUID | 是 | String | 分享 UUID |
+
+### 正确情况返回
+| 属性 | 类型 | 说明 |
+| :--: | :--: | :--: |
+| success | Boolean | 恒为 `true` |
