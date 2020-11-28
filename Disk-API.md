@@ -1,9 +1,9 @@
 # 文件服务
 ## 获取目录信息
 ### 接口描述
-接口 URL: `/api/disk/directory`
+接口 URL：`/api/disk/directory`
 
-请求方法： `GET`
+请求方法：`GET`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
@@ -29,11 +29,11 @@
 
 ## 创建目录
 ### 接口描述
-接口 URL: `/api/disk/createDir`
+接口 URL：`/api/disk/createDir`
 
-请求方法： `POST`
+请求方法：`POST`
 
-编码方式： `application/x-www-form-urlencoded`
+编码方式：`application/x-www-form-urlencoded`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
@@ -48,11 +48,11 @@
 
 ## 上传文件
 ### 接口描述
-接口 URL: `/api/disk/upload`
+接口 URL：`/api/disk/upload`
 
-请求方法： `POST`
+请求方法：`POST`
 
-编码方式： `multipart/form-data`
+编码方式：`multipart/form-data`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
@@ -68,9 +68,9 @@
 
 ## 下载文件
 ### 接口描述
-接口 URL: `/api/disk/download`
+接口 URL：`/api/disk/download`
 
-请求方法： `GET`
+请求方法：`GET`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
@@ -85,11 +85,11 @@
 
 ## 删除项目
 ### 接口描述
-接口 URL: `/api/disk/remove`
+接口 URL：`/api/disk/remove`
 
-请求方法： `POST`
+请求方法：`POST`
 
-编码方式： `application/x-www-form-urlencoded`
+编码方式：`application/x-www-form-urlencoded`
 
 ### 请求参数
 | 参数名称 | 必选 | 类型 | 说明 |
