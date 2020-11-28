@@ -33,7 +33,7 @@
 | 属性 | 类型 | 说明 |
 | :--: | :--: | :--: |
 | noteNum | Integer | 便签数量 |
-| notes | [NoteObj](#NoteObj) | 便签列表 |
+| notes | [[NoteObj]](#NoteObj) | 便签列表 |
 
 #### NoteObj
 | 属性 | 类型 | 说明 |
