@@ -1,7 +1,7 @@
 # 错误代码
 ## 通用错误 (1XX)
 | 错误码 | 错误信息 | 说明 | HTTP 状态码 |
-| :--: | :--: | :--: | :--: | :--: |
+| :--: | :--: | :--: | :--: |
 | 101 | Authentication Failure | 鉴权失败，携带错误 token 或 token 过期 | `401 Unauthorized` |
 | 102 | Wrong API URL | 没有找到该 API | `404 Not Found` |
 | 103 | Parameter Error | 缺少必要参数 | `400 Bad Request` |
