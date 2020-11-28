@@ -37,6 +37,7 @@
 #### ShareObj
 | 属性 | 类型 | 说明 |
 | :--: | :--: | :--: |
+| UUID | String | UUID |
 | name | String | 文件名 |
 | time | String | 分享时间戳 |
 | password | String | 分享密码 |
