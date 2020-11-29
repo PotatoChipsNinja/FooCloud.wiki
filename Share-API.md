@@ -39,7 +39,7 @@
 | :--: | :--: | :--: |
 | UUID | String | 分享 UUID |
 | name | String | 文件名 |
-| time | String | 分享时间戳 |
+| time | Integer | 分享时间戳 |
 | password | String | 分享密码 |
 | link | String | 分享链接后缀 |
 
@@ -60,3 +60,39 @@
 | 属性 | 类型 | 说明 |
 | :--: | :--: | :--: |
 | success | Boolean | 恒为 `true` |
+
+## 获取分享信息
+### 接口描述
+接口 URL: `/api/share/getInfo`
+
+请求方法： `GET`
+
+### 请求参数
+| 参数名称 | 必选 | 类型 | 说明 |
+| :--: | :--: | :--: | :--: |
+| link | 是 | String | 分享链接后缀 |
+| password | 否 | String | 分享密码，公开分享不需要该参数 |
+
+### 正确情况返回
+| 属性 | 类型 | 说明 |
+| :--: | :--: | :--: |
+| UUID | String | 分享 UUID |
+| name | String | 文件名 |
+| size | Integer | 文件大小 |
+| time | Integer | 分享时间戳 |
+
+## 下载分享文件
+### 接口描述
+接口 URL: `/api/share/download`
+
+请求方法： `GET`
+
+### 请求参数
+| 参数名称 | 必选 | 类型 | 说明 |
+| :--: | :--: | :--: | :--: |
+| UUID | 是 | String | 分享 UUID |
+
+### 正确情况返回
+| 属性 | 类型 | 说明 |
+| :--: | :--: | :--: |
+| url | String | 临时下载 URL，有效期 5 分钟 |
