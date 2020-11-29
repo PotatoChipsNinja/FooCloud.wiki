@@ -77,6 +77,7 @@
 | 属性 | 类型 | 说明 |
 | :--: | :--: | :--: |
 | UUID | String | 分享 UUID |
+| username | String | 分享者用户名 |
 | name | String | 文件名 |
 | size | Integer | 文件大小 |
 | time | Integer | 分享时间戳 |
