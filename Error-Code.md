@@ -24,6 +24,7 @@
 | 303 | File Already Exist | 文件已经存在 | `403 Forbidden` |
 | 304 | File Not Exist | 文件不存在 | `403 Forbidden` |
 | 305 | Share Not Exist | 分享不存在 | `403 Forbidden` |
+| 306 | Wrong Share Password | 分享密码错误 | `403 Forbidden` |
 
 ## 备忘录服务接口错误 (4XX)
 | 错误码 | 错误信息 | 说明 | HTTP 状态码 |
