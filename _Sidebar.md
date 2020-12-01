@@ -8,6 +8,10 @@
 ## 开发
 
 * [架构说明](https://github.com/PotatoChipsNinja/FooCloud/wiki/Structure)
+  * [日志模块](https://github.com/PotatoChipsNinja/FooCloud/wiki/Logger)
+  * [路由模块](https://github.com/PotatoChipsNinja/FooCloud/wiki/Routes)
+  * [鉴权模块](https://github.com/PotatoChipsNinja/FooCloud/wiki/Auth)
+  * [数据库模块](https://github.com/PotatoChipsNinja/FooCloud/wiki/DB)
 * [API 文档](https://github.com/PotatoChipsNinja/FooCloud/wiki/API-Docs)
   * [错误代码](https://github.com/PotatoChipsNinja/FooCloud/wiki/Error-Code)
   * [API 列表](https://github.com/PotatoChipsNinja/FooCloud/wiki/API-List)
