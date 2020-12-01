@@ -7,6 +7,7 @@
 
 ## 开发
 
+* [架构说明](https://github.com/PotatoChipsNinja/FooCloud/wiki/Structure)
 * [API 文档](https://github.com/PotatoChipsNinja/FooCloud/wiki/API-Docs)
   * [错误代码](https://github.com/PotatoChipsNinja/FooCloud/wiki/Error-Code)
   * [API 列表](https://github.com/PotatoChipsNinja/FooCloud/wiki/API-List)
