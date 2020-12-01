@@ -7,6 +7,8 @@
 
 ## 开发
 
+* [test](https://github.com/PotatoChipsNinja/FooCloud/wiki/test)
+  * [aaa](https://github.com/PotatoChipsNinja/FooCloud/wiki/test/aaa)
 * [架构说明](https://github.com/PotatoChipsNinja/FooCloud/wiki/Structure)
   * [日志模块](https://github.com/PotatoChipsNinja/FooCloud/wiki/Logger)
   * [路由模块](https://github.com/PotatoChipsNinja/FooCloud/wiki/Routes)
