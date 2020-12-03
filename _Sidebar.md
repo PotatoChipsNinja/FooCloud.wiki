@@ -1,7 +1,7 @@
 ## 基础
 
 * [首页](https://github.com/PotatoChipsNinja/FooCloud/wiki/Home)
-* 功能与特性
+* [功能与特性](https://github.com/PotatoChipsNinja/FooCloud/wiki/Feature)
 * 环境与部署
 * FAQ
 
