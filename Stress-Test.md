@@ -12,7 +12,7 @@
 >
 > RAM: 16 GB
 
-## 测试代码
+## 测试程序
 ```python
 from locust import HttpUser, between, task
 import json, random, string
@@ -109,7 +109,7 @@ class QuickstartUser(HttpUser):
 
 ## 性能测试及结果分析
 
-### 多用户时的响应速度
+### 多用户并发请求
 
 当总共 1500 个用户，每秒有 100 个用户加入时，测试结果如下
 <img src="assets/test/1500/total_requests_per_second_1606913650.png" width="60%" alt="" align=center />
@@ -129,7 +129,7 @@ class QuickstartUser(HttpUser):
 
 可以看出，当用户数达到 3000 以后，服务器对请求的响应时间的中位数已经超过了 2000 ms，甚至有不少响应时间可以达到 30000 ms
 
-#### 同步方法和异步方法的比较
+### 同步处理与异步处理性能比较
 FooCloud 服务端对 API 请求均使用异步回调的方式处理，执行代码时没有阻塞，大大提高了性能，可以处理大量的并发请求。为了说明采用异步方法提高了程序的并发性能。我们对同步与异步处理程序进行对比测试，均以总用户数 1200 人，每秒增加 100 名用户的量级，对同步写法和异步写法进行测试，比较二者的响应时间。
 
 以日志模块中的日志文件写入为例，其同步写法如下，使用 `try` `catch` 语句捕获异常：
@@ -166,7 +166,8 @@ function logger(content, fatal, callback) {
 }
 ```
 
-**结果比较**
+压力测试结果如下：
+
 <img src="assets/test/1200slow/response_times_(ms)_1606922952.png" width="60%" alt="" align=center />
 
 <img src="assets/test/1200fast/response_times_(ms)_1606923740.png" width="60%" alt="" align=center />
