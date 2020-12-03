@@ -8,7 +8,7 @@
   * [扩展应用：备忘录](https://github.com/PotatoChipsNinja/FooCloud/wiki/Extend-Memo)
   * [扩展应用：待办事项](https://github.com/PotatoChipsNinja/FooCloud/wiki/Extend-TODO)
 * [特性](https://github.com/PotatoChipsNinja/FooCloud/wiki/Feature)
-* 环境与部署
+* [环境与部署](https://github.com/PotatoChipsNinja/FooCloud/wiki/Deploy)
 * FAQ
 
 ## 开发
