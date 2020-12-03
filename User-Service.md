@@ -1,11 +1,11 @@
 # 用户服务
 ## 注册
 完成新用户的注册，能够在用户名重复、密码不合法等错误情况下给予用户可视化提示
-![注册](assets/feature/register)
+![注册](assets/feature/register.png)
 
 ## 登录
 完成用户登录，能够在用户名密码错误等错误情况下给予用户可视化提示
-![登录](assets/feature/login)
+![登录](assets/feature/login.png)
 
 ## 登出
 用户在登录状态下的任意页面均可通过导航栏上的登出按钮完成登出
