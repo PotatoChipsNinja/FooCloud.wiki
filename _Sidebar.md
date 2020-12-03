@@ -2,6 +2,13 @@
 
 * [首页](https://github.com/PotatoChipsNinja/FooCloud/wiki/Home)
 * [功能与特性](https://github.com/PotatoChipsNinja/FooCloud/wiki/Feature)
+  * 功能
+    * [用户服务](https://github.com/PotatoChipsNinja/FooCloud/wiki/User-Service)
+    * [文件服务](https://github.com/PotatoChipsNinja/FooCloud/wiki/Disk-Service)
+    * [分享服务](https://github.com/PotatoChipsNinja/FooCloud/wiki/Share-Service)
+    * [扩展应用：备忘录](https://github.com/PotatoChipsNinja/FooCloud/wiki/Extend-Memo)
+    * [扩展应用：待办事项](https://github.com/PotatoChipsNinja/FooCloud/wiki/Extend-TODO)
+  * 特性
 * 环境与部署
 * FAQ
 
