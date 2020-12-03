@@ -1,6 +1,7 @@
 # 扩展性
 FooCloud 采用模块化设计，方便新增扩展应用。
-![扩展应用](assets/extend.png)
+
+<img src="assets/extend.png" width="30%" alt="扩展应用" align=center />
 
 服务端项目结构大致如下：
 ```
