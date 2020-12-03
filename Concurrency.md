@@ -64,3 +64,37 @@ function cancel(username, UUID, callback) {
 <img src="assets/test/1200fast/response_times_(ms)_1606923740.png" width="60%" alt="" align=center />
 
 ## 多任务异步并行
+在 FooCloud 的设计过程中，有时会遇到同时进行多个 I/O 操作的需求，为了不阻塞线程，需要采取异步回调的方式进行处理，并在回调函数中判断任务是否全部完成。
+
+以删除文件功能为例，当 FooCloud 需要删除多个文件时，调用 `removeFile()` 函数，传入待删除文件列表 `fileList` 和回调函数 `callback` 两个参数。该函数实现如下：
+``` js
+function removeFile(fileList, callback) {
+  logger(`Remove files: ${fileList.toString()}`)
+
+  if (fileList.length == 0) {
+    // 特判列表为空
+    callback()
+    return
+  }
+
+  let uploadsPath = path.join(__dirname, '../uploads')
+  let works = fileList.length  // 并发任务数
+  for (let i = 0; i < works; i++) {
+    fs.unlink(path.join(uploadsPath, fileList[i]), (err) => {
+      if (err) {
+        callback(err)
+        return
+      }
+
+      // 完成该文件的删除任务
+      works--;
+      if (works == 0) {
+        // 所有删除任务均完成
+        callback()
+      }
+    })
+  }
+}
+```
+
+可以看到，使用 `works` 变量存储未完成的任务数，然后通过 `for` 循环一次性提交全部任务请求。注意，在这些异步删除文件的请求的回调函数中，包含对任务是否全部完成的判断。每当一个操作成功完成后，将 `works` 变量自减 `1`，代表待完成任务数减一。此时，若 `works` 被减为 `0`，说明所有异步任务均执行完毕，则进行回调。
