@@ -29,3 +29,8 @@
     * [分享服务](https://github.com/PotatoChipsNinja/FooCloud/wiki/Share-API)
     * [备忘录服务](https://github.com/PotatoChipsNinja/FooCloud/wiki/Memo-API)
     * [待办事项服务](https://github.com/PotatoChipsNinja/FooCloud/wiki/TODO-API)
+
+## 测试
+
+* [API 单元测试](https://github.com/PotatoChipsNinja/FooCloud/wiki/API-Test)
+* [压力测试](https://github.com/PotatoChipsNinja/FooCloud/wiki/Stress-Test)
