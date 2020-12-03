@@ -19,7 +19,7 @@ db.connect((err) => {
 ```
 主程序通过回调函数监听连接错误，若连接失败则调用 `logger` 并传入退出的回调函数。
 
-<img src="assets/connectErr.png" width="30%" alt="数据库连接错误" align=center />
+<img src="assets/connectErr.png" width="60%" alt="数据库连接错误" align=center />
 
 ## API 错误处理
 对于处理 API 请求中可能出现的错误，FooCloud 设计了一套完整的 API 错误编码，以确保所有 API 都能正常得到响应。
